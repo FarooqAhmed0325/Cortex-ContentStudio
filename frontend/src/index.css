@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Aptos", "Segoe UI Variable", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+
+  --color-page: #f6f7f4;
+  --color-slate-50: #f1f5f1;
+  --color-slate-100: #e9efea;
+  --color-slate-200: #dfe6e0;
+  --color-slate-300: #cbd6cf;
+  --color-slate-400: #98a69e;
+  --color-slate-500: #687771;
+  --color-slate-600: #56665f;
+  --color-slate-700: #43534c;
+  --color-slate-800: #34443d;
+  --color-slate-900: #263631;
+  --color-slate-950: #1b2924;
+
+  --color-forest-50: #f1f5f1;
+  --color-forest-100: #dce8e2;
+  --color-forest-200: #c4d6cd;
+  --color-forest-300: #9db9ad;
+  --color-forest-400: #72988a;
+  --color-forest-500: #37685c;
+  --color-forest-600: #2f5b50;
+  --color-forest-700: #244c43;
+  --color-forest-800: #1d4038;
+  --color-forest-900: #17362f;
+
+  --color-emerald-50: #f1f5f1;
+  --color-emerald-100: #dce8e2;
+  --color-emerald-200: #c4d6cd;
+  --color-emerald-300: #9db9ad;
+  --color-emerald-400: #72988a;
+  --color-emerald-500: #37685c;
+  --color-emerald-600: #2f5b50;
+  --color-emerald-700: #244c43;
+  --color-emerald-800: #1d4038;
+  --color-emerald-900: #17362f;
+
+  --color-amber-50: #fcf6f0;
+  --color-amber-100: #f4e8dc;
+  --color-amber-200: #e7d2bd;
+  --color-amber-300: #d7b18d;
+  --color-amber-400: #c28b5a;
+  --color-amber-500: #a86f42;
+  --color-amber-600: #8b5934;
+  --color-amber-700: #71472b;
+  --color-amber-800: #583822;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: #f6f7f4;
+  color: #263631;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+a,
+input,
+textarea,
+select {
+  transition-property: color, background-color, border-color, box-shadow, opacity, transform;
+  transition-duration: 160ms;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.18s ease-out both;
+}
+
+.animate-fade-in {
+  animation: fade-in 0.16s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-in-up,
+  .animate-fade-in {
+    animation: none;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid #244c43;
+  outline-offset: 2px;
+}

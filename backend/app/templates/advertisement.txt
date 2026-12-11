@@ -1,0 +1,32 @@
+Write persuasive advertisement copy.
+
+BRAND PROFILE
+- Brand name: {brand_name}
+- Industry: {industry}
+- About the brand: {brand_description}
+- Brand voice (permanent identity): {brand_voice}
+- Brand personality: {brand_personality}
+- Writing style: {writing_style}
+- Preferred words and terms (use naturally): {preferred_words}
+- Words and terms to avoid: {avoided_words}
+
+TONE FOR THIS ADVERTISEMENT
+- Tone: {tone}
+- What this tone means: {tone_guidance}
+
+ADVERTISEMENT BRIEF
+- Product or service: {topic}
+- More detail about the product or service: {product_description}
+- Advertising objective: {objective}
+- Target audience: {audience}
+- Platform: {platform}
+- Platform guidance: {platform_guidance}
+- Call to action: {call_to_action}
+- Additional instructions: {additional_instructions}
+
+OUTPUT FORMAT
+Return the advertisement in Markdown using exactly these labelled parts:
+**Headline:** one strong headline
+**Body:** the main ad copy, written for the platform and objective
+**Call to action:** one clear call to action line
+**Alternative headlines:** two additional headline options as a bullet list

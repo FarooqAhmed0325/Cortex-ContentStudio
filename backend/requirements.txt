@@ -1,0 +1,27 @@
+# Cortex ContentStudio - backend dependencies
+# Lower bounds only: pip installs the newest compatible releases.
+# After a successful install you can run `pip freeze > requirements.lock.txt`
+# to record the exact versions you tested with.
+
+fastapi>=0.115
+uvicorn[standard]>=0.30
+sqlalchemy>=2.0.30
+alembic>=1.13
+psycopg[binary]>=3.1
+pydantic>=2.7
+pydantic-settings>=2.3
+email-validator>=2.1
+PyJWT>=2.8
+bcrypt>=4.1
+
+# AI (LangChain + Groq)
+langchain-core>=0.3
+langchain-groq>=0.3
+
+# Export formats
+reportlab>=4.0
+python-docx>=1.1
+
+# Testing
+pytest>=8.0
+httpx>=0.27

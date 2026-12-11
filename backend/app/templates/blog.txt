@@ -1,0 +1,31 @@
+Write a complete blog article.
+
+BRAND PROFILE
+- Brand name: {brand_name}
+- Industry: {industry}
+- About the brand: {brand_description}
+- Brand voice (permanent identity): {brand_voice}
+- Brand personality: {brand_personality}
+- Writing style: {writing_style}
+- Preferred words and terms (use naturally): {preferred_words}
+- Words and terms to avoid: {avoided_words}
+
+TONE FOR THIS ARTICLE
+- Tone: {tone}
+- What this tone means: {tone_guidance}
+
+ARTICLE BRIEF
+- Topic: {topic}
+- Product or service context: {product_description}
+- Target audience: {audience}
+- Target length: about {word_count} words
+- Keywords to include naturally (do not stuff): {keywords}
+- Additional instructions: {additional_instructions}
+
+OUTPUT FORMAT
+Write the article in Markdown:
+- Start with a single "# " title line that is clear and engaging.
+- Follow with a short introduction that hooks the reader.
+- Organise the body with "## " section headings. Use short paragraphs and, where helpful, bullet lists.
+- End with a concluding section that summarises the key points and gives the reader a sensible next step.
+- Stay close to the target length.

@@ -1,0 +1,28 @@
+Write one social media caption.
+
+BRAND PROFILE
+- Brand name: {brand_name}
+- Industry: {industry}
+- About the brand: {brand_description}
+- Brand voice (permanent identity): {brand_voice}
+- Brand personality: {brand_personality}
+- Writing style: {writing_style}
+- Preferred words and terms (use naturally): {preferred_words}
+- Words and terms to avoid: {avoided_words}
+
+TONE FOR THIS CAPTION
+- Tone: {tone}
+- What this tone means: {tone_guidance}
+
+CAPTION BRIEF
+- Subject or product: {topic}
+- More detail: {product_description}
+- Target audience: {audience}
+- Social media platform: {platform}
+- Platform guidance: {platform_guidance}
+- Hashtags: {hashtag_guidance}
+- Call to action: {call_to_action}
+- Additional instructions: {additional_instructions}
+
+OUTPUT FORMAT
+Return only the caption text, ready to paste into the platform. Put hashtags (if requested) on their own final line. Use emojis only if they suit the brand and tone.
